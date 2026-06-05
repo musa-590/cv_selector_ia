@@ -79,7 +79,7 @@ pnpm --version           # Debe mostrar: 9.x.x+
 ### 1. Clonar el Repositorio
 
 ```bash
-git clone <url-del-repositorio>
+git clone https://github.com/musa-590/cv_selector_ia
 cd sistema-selector-cv
 ```
 
